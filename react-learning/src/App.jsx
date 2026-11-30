@@ -13,6 +13,7 @@ import { Events } from "./components/Events";
 
 import UseState from "./components/UseState";
 import Mapfilter from "./components/Mapfilter";
+import UseEffect from "./components/UseEffect";
 
 // =========================================================
 // PR-003: REACT PROPS - PARENT COMPONENT
@@ -123,6 +124,7 @@ export const App = () => {
       <Events />
       <UseState />
       <Mapfilter />
+      <UseEffect />
 
       {/* ================================================
           PRODUCT 1: IPHONE
