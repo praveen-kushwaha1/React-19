@@ -15,6 +15,8 @@ import UseState from "./components/UseState";
 import Mapfilter from "./components/Mapfilter";
 import UseEffect from "./components/UseEffect";
 import FetchData from "./components/FetchData";
+import Form_Handling from "./components/Form_Handling";
+import Multiple_Input_Handling from "./components/Multiple_Input_Handling";
 
 // =========================================================
 // PR-003: REACT PROPS - PARENT COMPONENT
@@ -126,7 +128,9 @@ export const App = () => {
       <UseState />
       <Mapfilter />
       <UseEffect />
-      <FetchData />
+      {/* <FetchData /> */}
+      <Form_Handling />
+      <Multiple_Input_Handling />
 
       {/* ================================================
           PRODUCT 1: IPHONE
